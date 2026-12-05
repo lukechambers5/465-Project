@@ -4,6 +4,8 @@ A browser game that teaches you to spot phishing. You fish in the Florida Evergl
 
 Built with React, TypeScript, and Vite. It runs entirely in the browser, with no backend, database, or API keys.
 
+Live Deployment: https://465-project.vercel.app/ 
+
 ## Getting started
 
 ### Prerequisites
